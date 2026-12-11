@@ -56,6 +56,9 @@ Here follows an index for the DogeOS documentation.
   - [Coding style manual](
       https://github.com/themartiancompany/dogeos-coding-style)
 
+- [Programs list](
+    Programs.md)
+  
 - [Data repository](
     https://github.com/themartiancompany/dogeos-data).
 

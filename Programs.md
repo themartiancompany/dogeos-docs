@@ -197,6 +197,8 @@ context of DogeOS sorted by alphabetical order.
     https://github.com/themartiancompany/reallymakepkg),
 - [`remote-recorder`](
     https://github.com/themartiancompany/remote-recorder),
+- [`safely-serve`](
+    https://github.com/themartiancompany/safely-serve),
 - [`sdotool`](
     https://github.com/themartiancompany/sdotool),
 - [`senzacoreutils`](

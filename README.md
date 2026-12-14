@@ -24,9 +24,9 @@
 <div
    align="center">
   <a
-     href="https://github.com/themartiancompany/dogeos">
+     href="https://dogeos.humaninstrumentalityproject.org">
     <img
-       src="https://raw.githubusercontent.com/themartiancompany/dogeos-data/c17f4d8ab98863c48d20e8d742861753278f2cc4/dogeos-landscape.png"
+       src="https://dogeos.data.humaninstrumentalityproject.org/dogeos-landscape.png"
        width="500"
     />
   </a>
@@ -59,8 +59,11 @@ Here follows an index for the DogeOS documentation.
 - [Programs list](
     Programs.md)
   
-- [Data repository](
-    https://github.com/themartiancompany/dogeos-data).
+- [Static data repository](
+    https://dogeos.data.humaninstrumentalityproject.org).
+
+- [Authors](
+    AUTHORS.rst)
 
 The documentation is released under the terms of the
 GNU Affero General Public License version 3.

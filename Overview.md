@@ -32,7 +32,7 @@ DogeOS derives its
   https://github.com/themartiancompany/evmfs-docs/tree/master/Undeletability.md)
 property from the fact the source code of the
 [Ur](
-  https://github.com/themartiancompany/ur)
+  https://ur.humanintrumentalityproject.org)
 packages which is composed has been written
 on the
 [Ethereum Virtual Machine File System](
@@ -76,7 +76,7 @@ Release of MacOS (`macos`) base
 binary packages is currently being postponed because
 the `system-7` (*System 7*, also known as *MacOS 7*)
 [Ur](
-  https://github.com/themartiancompany/ur)
+  https://ur.humaninstrumentalityproject.org)
 package already provides an easy way for developers
 to develop and run MacOS applications natively on other
 DogeOS bases with greater performance than on a MacOS
@@ -106,7 +106,7 @@ Ur Gur support for a platform is obtained by appropriately
 configuring the Github or the Gitlab continuous integration (CI)
 configuration file in Ur
 [Universal Recipe](
-  https://github.com/themartiancompany/ur-ur).
+  https://ur.docs.humaninstrumentalityproject.org/UniversalRecipes.md).
 
 All components of DogeOS needed to access the Ur
 are core components.

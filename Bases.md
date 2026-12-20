@@ -24,7 +24,7 @@
 An operating system base is considered supported by DogeOS
 if
 [`ur`](
-  https://github.com/themartiancompany/ur)
+  https://ur.humaninstrumentalityproject.org)
 runs on the platform.
 
 For an operating system base to be considered fully
@@ -96,7 +96,7 @@ Release of MacOS (`macos`) base
 binary packages is currently being postponed because
 the `system-7` (*System 7*, also known as *MacOS 7*)
 [Ur](
-  https://github.com/themartiancompany/ur)
+  https://ur.humaninstrumentalityproject.org)
 package already provides an easy way for developers
 to develop and run MacOS applications natively on other
 DogeOS bases with greater performance than on a MacOS

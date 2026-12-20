@@ -64,7 +64,7 @@ context of DogeOS sorted by alphabetical order.
 - [`ascii-viewer`](
     https://github.com/themartiancompany/ascii-viewer),
 - [`aspe`](
-    https://github.com/themartiancompany/aspe),
+    https://aspe.humaninstrumentalityproject.org),
 - [`aspe.js`](
     https://github.com/themartiancompany/aspe.js),
 - [`bbrightnessctl`](
@@ -134,13 +134,13 @@ context of DogeOS sorted by alphabetical order.
 - [`evm-wallet.js`](
     https://github.com/themartiancompany/evm-wallet.js)
 - [`evmfs`](
-    https://github.com/themartiancompany/evmfs)
+    https://evmfs.humaninstrumentalityproject.org)
 - [`evmfs.js`](
     https://github.com/themartiancompany/evmfs.js)
 - [`focused-window-indicator`](
     https://github.com/themartiancompany/focused-window-indicator),
 - [`fur`](
-    https://github.com/themartiancompany/fur),
+    https://fur.humaninstrumentalityproject.org),
 - [`gh-dl`](
     https://github.com/themartiancompany/gh-dl),
 - [`gl-dl`](
@@ -168,7 +168,7 @@ context of DogeOS sorted by alphabetical order.
 - [`libcoreutils`](
     https://github.com/themartiancompany/libcoreutils),
 - [`libevm`](
-    https://github.com/themartiancompany/libevm)
+    https://libevm.humaninstrumentalityproject.org)
 - [`libevm.js`](
     https://github.com/themartiancompany/libevm.js)
 - [`luks-tools`](
@@ -238,11 +238,11 @@ context of DogeOS sorted by alphabetical order.
 - [`videogame-launcher`](
     https://github.com/themartiancompany/videogame-launcher),
 - [`ucantellme`](
-    https://github.com/themartiancompnay/ucantellme),
+    https://github.com/themartiancompany/ucantellme),
 - [`ur`](
-    https://github.com/themartiancompnay/ur),
+    https://ur.humaninstrumentalityproject.org).
 - [`ur.js`](
-    https://github.com/themartiancompnay/ur.js),
+    https://github.com/themartiancompany/ur.js).
 
 Here follows a list of existing programs The Martian Company
 had to fork or to has to keep separate branches.

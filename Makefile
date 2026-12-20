@@ -31,9 +31,12 @@ _DATA_TYPE ?= docs
 _GHPAGES_CUSTOM_DOMAIN ?= true
 _DOMAIN_ROOT ?= humaninstrumentalityproject.org
 _DOMAIN ?= $(_PROJECT).$(_DATA_TYPE).$(_DOMAIN_ROOT)
+_DATA_DOMAIN ?= $(_PROJECT).data.$(_DOMAIN_ROOT)
 _GITHUB_NS ?= themartiancompany
 _GHPAGES_HTTP_URL ?= https://$(_GITHUB_NS).github.io/$(_PROJECT)-$(_DATA_TYPE)
+_GHPAGES_DATA_HTTP_URL ?= https://$(_GITHUB_NS).github.io/$(_PROJECT)-data
 _HTTP_URL ?= https://$(_DOMAIN)
+_DATA_HTTP_URL ?= https://$(_DATA_DOMAIN)
 HTML_GENERATOR ?= pandoc
 PREFIX ?= /usr/local
 DOC_DIR=$(DESTDIR)$(PREFIX)/share/doc/$(_PROJECT)
@@ -72,11 +75,17 @@ build-doc:
 	  "variables.rst" > \
 	  "build/variables.rst"; \
 	_HTTP_URL="$(_HTTP_URL)"; \
+	_DATA_HTTP_URL="$(_DATA_HTTP_URL)"; \
 	if [[ "$(_GHPAGES_CUSTOM_DOMAIN)" == "true" ]]; then \
-	  _MAN_URL="$(_GHPAGES_HTTP_URL)"; \
+	  _HTTP_URL="$(_GHPAGES_HTTP_URL)"; \
+	  _DATA_HTTP_URL="$(_GHPAGES_DATA_HTTP_URL)"; \
 	fi; \
 	sed \
 	  "s|insert.domain.here|$${_HTTP_URL}|g" \
+	  -i \
+	  "build/variables.rst"; \
+	sed \
+	  "s|insert.data.domain.here|$${_DATA_HTTP_URL}|g" \
 	  -i \
 	  "build/variables.rst"; \
 	cp \
@@ -90,6 +99,10 @@ build-doc:
 	for _file in *"tags.html"; do \
 	  sed \
 	    "s|insert.domain.here|$${_HTTP_URL}|g" \
+	    -i \
+	    "build/$${_file}"; \
+	  sed \
+	    "s|insert.data.domain.here|$${_DATA_HTTP_URL}|g" \
 	    -i \
 	    "build/$${_file}"; \
 	done; \
@@ -208,19 +221,18 @@ build-doc-rst-pandoc:
 
 build-gh-pages:
 
-	make \
-	  build-doc
-	git \
-	  init \
-	    "build" \
-	    --initial-branch \
-	      "gh-pages" || \
 	git \
 	  clone \
 	    "https://github.com/$(_GITHUB_NS)/$(_PROJECT)-$(_DATA_TYPE)" \
 	    --branch \
 	      "gh-pages" \
 	    "build" || \
+	true; \
+	git \
+	  init \
+	    "build" \
+	    --initial-branch \
+	      "gh-pages" || \
 	true; \
 	git \
 	  -C \
@@ -237,6 +249,8 @@ build-gh-pages:
 	    "origin" \
 	      "gh-pages" || \
 	true; \
+	make \
+	  build-doc; \
 	cd \
 	  "build"; \
 	git \

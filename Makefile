@@ -120,6 +120,7 @@ build-doc:
 	  "$(BUILD_DIR)/favicon.html" \
 	  "$(BUILD_DIR)"*.md \
 	  "$(BUILD_DIR)"*.tags.html \
+	  "$(BUILD_DIR)"*.tags.html \
 	  "$(BUILD_DIR)"*.rst;
 
 build-doc-md-docutils:
@@ -245,14 +246,14 @@ build-gh-pages:
 	    "$(BUILD_DIR)" \
 	  remote \
 	    add \
-	      "origin" \
+	      "origin-$(_GITHUB_NS)" \
 	      "github:$(_GITHUB_NS)/$(_PROJECT)-$(_DATA_TYPE)" || \
 	true; \
 	git \
 	  -C \
 	    "$(BUILD_DIR)" \
 	  pull \
-	    "origin" \
+	    "origin-$(_GITHUB_NS)" \
 	      "gh-pages" || \
 	true; \
 	make \
@@ -289,7 +290,7 @@ publish-gh-pages:
 	  "$(BUILD_DIR)"; \
 	git \
 	  push \
-	    "origin" \
+	    "origin-$(_GITHUB_NS)" \
 	    "gh-pages" \
 	    --force || \
 	true
@@ -305,12 +306,12 @@ uninstall-man:
 	done
 
 _PHONY_TARGETS=\
-  build-gh-pages \
   build-doc \
   build-doc-md-docutils \
   build-doc-md-pandoc \
   build-doc-rst-docutils \
   build-doc-rst-pandoc \
+  build-gh-pages \
   install \
   install-doc \
   install-man \

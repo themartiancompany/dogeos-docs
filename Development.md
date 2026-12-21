@@ -19,9 +19,9 @@
 [comment]: <> (See the GNU Affero General Public License)
 [comment]: <> (for more details.)
 
-### Development
+# Development
 
-#### Ports
+## Ports
 
 You may want to start a port if you're into
 operating systems.
@@ -65,12 +65,16 @@ Hurd port is at the stage of having the
   https://github.com/themartiancompany/hurd-ur)
 universal recipe build.
 
-#### Related resources
+### Related resources
 
  - [Ur documentation](
      https://github.com/themartiancompany/ur-docs)
  - [Universal recipe](
      https://github.com/themartiancompany/ur-docs/tree/master/UniversalRecipes.md)
 
+## License
 The documentation is released under the terms of the
 GNU Affero General Public License version 3.
+
+## [Documentation homepage](
+     README.md)

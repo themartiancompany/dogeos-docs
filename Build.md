@@ -19,7 +19,7 @@
 [comment]: <> (See the GNU Affero General Public License)
 [comment]: <> (for more details.)
 
-### Build instructions
+# Build instructions
 
 Being an extension of Life, a minimal immutable binary image of
 the DogeOS GNU/Linux base can be obtained by building the
@@ -57,5 +57,10 @@ dongle as a best effort mitigation for a simple class of
   https://en.wikipedia.org/wiki/Evil_maid_attack)
 attacks.
 
+## License
+
 The documentation is released under the terms of the
 GNU Affero General Public License version 3.
+
+## [Documentation homepage](
+     README.md)

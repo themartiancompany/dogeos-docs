@@ -19,7 +19,7 @@
 [comment]: <> (See the GNU Affero General Public License)
 [comment]: <> (for more details.)
 
-### Programs
+# Programs
 
 Here follows an ever increasing list of the programs which
 The Martian Company had to write in the
@@ -116,7 +116,7 @@ context of DogeOS sorted by alphabetical order.
 - [`evm-contracts-abi-get`](
     https://github.com/themartiancompany/evm-contracts-abi-get)
 - [`evm-contracts-tools`](
-    https://github.com/themartiancompany/evm-contracts-tools)
+    https://evm-contracts-tools.humaninstrumentalityproject.org)
 - [`evm-contracts-tools.js`](
     https://github.com/themartiancompany/evm-contracts-tools.js)
 - [`evm-git`](
@@ -130,7 +130,7 @@ context of DogeOS sorted by alphabetical order.
 - [`evm-make`](
     https://github.com/themartiancompany/evm-make)
 - [`evm-wallet`](
-    https://github.com/themartiancompany/evm-wallet)
+    https://evm-wallet.humaninstrumentalityproject.org)
 - [`evm-wallet.js`](
     https://github.com/themartiancompany/evm-wallet.js)
 - [`evmfs`](
@@ -154,7 +154,7 @@ context of DogeOS sorted by alphabetical order.
 - [`grub-tools`](
     https://github.com/themartiancompany/grub-tools),
 - [`gur`](
-    https://github.com/themartiancompany/gur),
+    https://gur.humaninstrumentalityproject.org),
 - [`gurl`](
     https://github.com/themartiancompany/gurl),
 - [`hotnamectl`](
@@ -198,7 +198,7 @@ context of DogeOS sorted by alphabetical order.
 - [`process-browserify`](
     https://github.com/themartiancompany/process-browserify),
 - [`pub`](
-    https://github.com/themartiancompany/pub),
+    https://pub.humaninstrumentalityproject.org),
 - [`reallymakepkg`](
     https://github.com/themartiancompany/reallymakepkg),
 - [`remote-recorder`](
@@ -249,48 +249,41 @@ had to fork or to has to keep separate branches.
 
 - [`archiso`](
     https://github.com/themartiancompany/archiso)
+
 - [`pacman`](
     https://github.com/themartiancompnay/pacman),
+
 - [`solidity`](
     https://github.com/themartiancompany/solidity),
 
-### Source code immutability
+## See also
 
-DogeOS source code is written on the
-[Ethereum Virtual Machine File System](
-  https://github.com/themartiancompany/evmfs),
-so until the blockchain networks on which
-the it has been written stay used, the
-operating system source code can be recovered
-at any time and the system seamlessly
-rebuilt from scratch.
+- [Bases](
+    Bases.md)
 
-#### Root file system immutability and boot key
 
-DogeOS
-[Ur package](
-  https://github.com/themartiancompany/dogeos-ur)
-binary images, if
-written on a read-only support such as
-a CDROM produce an immutable system,
-as in no further changes can be produced
-on the part of the system loaded on the
-read-only supports.
+- [Build](
+    Build.md)
 
-By default the
-[archiso profile](
-  https://github.com/dogeos/tree/master/dogeos/profiledef.sh)
-is configured to generate a second image to be
-put on a read-only support or
-an USB drive to be used as boot key.
 
-When the security key is used,
-it is convenient to connect
-to your computer some non-volatile read-write
-memory of some kind using some
-storage medium like an hard-drive
-or a solid state drive in order to conveniently
-save your session.
+- [Development](
+    Rationale.md)
+
+
+- [Rationale](
+    Rationale.md)
+
+
+- [Security](
+    Security.md)
+
+
+## License
 
 The documentation is released under the terms of the
-GNU Affero General Public License version 3.
+[GNU Affero General Public License version 3](
+  COPYING).
+
+
+## [Documentation homepage](
+     README.md)

@@ -19,7 +19,7 @@
 [comment]: <> (See the GNU Affero General Public License)
 [comment]: <> (for more details.)
 
-### Overview
+# Overview
 
 DogeOS is an application layer over an operating system base
 (a platform), which may have or may have not been provided by
@@ -29,14 +29,14 @@ Regardless, DogeOS will manage it.
 
 DogeOS derives its
 [undeletability](
-  https://github.com/themartiancompany/evmfs-docs/tree/master/Undeletability.md)
+  https://evmfs.docs.humaninstrumentalityproject.org/Undeletability.md)
 property from the fact the source code of the
 [Ur](
   https://ur.humanintrumentalityproject.org)
 packages which is composed has been written
 on the
 [Ethereum Virtual Machine File System](
-  https://github.com/themartiancompany/evmfs).
+  https://evmfs.humaninstrumentalityproject.org).
 
 An operating system DogeOS is able to run on is called a *base*.
 
@@ -72,7 +72,7 @@ Termux, Windows base packages are compatible with
 
 Release of MacOS (`macos`) base
 [Gur](
-  https://github.com/themartiancompany/gur)
+  https://gur.humaninstrumentalityproject.org)
 binary packages is currently being postponed because
 the `system-7` (*System 7*, also known as *MacOS 7*)
 [Ur](
@@ -121,5 +121,12 @@ The Martian Company provides in place
 of Google are core components of the DogeOS
 Android base.
 
+
+## License
+
 The documentation is released under the terms of the
 GNU Affero General Public License version 3.
+
+
+## [Documentation homepage](
+     README.md)

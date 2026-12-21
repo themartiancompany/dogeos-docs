@@ -19,9 +19,9 @@
 [comment]: <> (See the GNU Affero General Public License)
 [comment]: <> (for more details.)
 
-### Security
+# Security
 
-### Source code immutability
+## Source code immutability
 
 DogeOS source code is written on the
 [Ethereum Virtual Machine File System](
@@ -32,7 +32,7 @@ operating system source code can be recovered
 at any time and the system seamlessly
 rebuilt from scratch.
 
-#### Root file system immutability and boot key
+## Root file system immutability and boot key
 
 DogeOS
 [Ur package](
@@ -59,5 +59,11 @@ storage medium like an hard-drive
 or a solid state drive in order to conveniently
 save your session.
 
+## License
+
 The documentation is released under the terms of the
 GNU Affero General Public License version 3.
+
+
+## [Documentation homepage](
+     README.md)

@@ -28,7 +28,7 @@ the DogeOS GNU/Linux base can be obtained by building the
 universal recipe and installing the corresponding package.
 Using the
 [Ur](
-  https://github.com/themartiancompany/ur)
+  https://ur.humaninstrumentalityproject.org)
 to build the image is recommended but not mandatory.
 
 The `life` package will install an ISO file at the
@@ -48,7 +48,7 @@ further operations.
 
 Internally, the build procedure uses The Martian Company's
 [Archiso](
-  https://github.com/themartiancompany/archiso)
+  https://archiso.humaninstrumentalityproject.org)
 fork, which has support for extra bootloader configurations,
 setting up the writable area, encrypting both the root file
 system and the user writable area and producing an USB security
@@ -57,10 +57,33 @@ dongle as a best effort mitigation for a simple class of
   https://en.wikipedia.org/wiki/Evil_maid_attack)
 attacks.
 
+
+## See also
+
+- [Bases](
+    Development.md)
+
+
+- [Development](
+    Development.md)
+
+
+- [Programs](
+    Security.md)
+
+
+- [Rationale](
+    Rationale.md)
+
+
+- [Security](
+    Security.md)
+
 ## License
 
 The documentation is released under the terms of the
 GNU Affero General Public License version 3.
+
 
 ## [Documentation homepage](
      README.md)

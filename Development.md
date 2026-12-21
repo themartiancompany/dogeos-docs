@@ -29,7 +29,7 @@ operating systems.
 There are some incomplete ports, as no
 attempts to run the
 [Ur](
-  https://github.com/themartiancompany/ur)
+  https://ur.humaninstrumentalityproject.org)
 on those systems.
 
 The
@@ -41,7 +41,7 @@ that
   https://github.com/themartiancompany/temple-os-ur)
 ur package has been published and its
 [Git\* Ur](
-  https://github.com/themartiancompany/gur))
+  https://gur.humaninstrumentalityproject.org))
 Github mirror is at
 [`temple-os-ur`](
   https://github.com/themartiancompany/temple-os-ur);
@@ -49,7 +49,7 @@ System 7 (`system7`) port is at the same
 level but for obvious reasons the universal recipes
 are only saved
 [on-chain](
-  https://github.com/themartiancompany/evmfs).
+  https://evmfs.humaninstrumentalityproject.org).
 
 For those systems no `ur` package has been ported
 as far as we know nor we know any
@@ -57,7 +57,7 @@ Bash interpreter for either of those environments.
 Neverthless the resources needed to start
 a port have been
 [blockchain undeletable](
-  https://github.com/themartiancompany/evmfs-docs/tree/master/Undeletability.md).
+  https://evmfs.docs.humaninstrumentalityproject.org/Undeletability.md).
 is either.
 
 Hurd port is at the stage of having the
@@ -68,13 +68,22 @@ universal recipe build.
 ### Related resources
 
  - [Ur documentation](
-     https://github.com/themartiancompany/ur-docs)
+     https://ur.docs.humaninstrumentalityproject.org)
+
+
  - [Universal recipe](
-     https://github.com/themartiancompany/ur-docs/tree/master/UniversalRecipes.md)
+     https://ur.docs.humaninstrumentalityproject.org/UniversalRecipes.md)
+
+
+ - [Reallymakepkg](
+     https://reallymakepkg.themartiancompany.org)
+
 
 ## License
+
 The documentation is released under the terms of the
 GNU Affero General Public License version 3.
+
 
 ## [Documentation homepage](
      README.md)
